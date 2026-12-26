@@ -3,22 +3,23 @@
     android:id="@+id/rootScroll"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/page_background"
     android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:paddingStart="24dp"
+        android:paddingStart="20dp"
         android:paddingTop="32dp"
-        android:paddingEnd="24dp"
+        android:paddingEnd="20dp"
         android:paddingBottom="32dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="屏幕常亮"
-            android:textColor="#1B1F1D"
+            android:textColor="@color/text_primary"
             android:textSize="28sp"
             android:textStyle="bold" />
 
@@ -28,14 +29,14 @@
             android:layout_marginTop="8dp"
             android:lineSpacingExtra="2dp"
             android:text="只作用于当前这一次亮屏：开启后阻止自动息屏，手动熄屏后自动恢复。不会主动点亮屏幕，也不会修改亮度。"
-            android:textColor="#5C665F"
+            android:textColor="@color/text_secondary"
             android:textSize="14sp" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_card"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -43,7 +44,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="当前状态"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <TextView
@@ -52,7 +53,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="当前状态：已关闭"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="20sp"
                 android:textStyle="bold" />
 
@@ -62,7 +63,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="屏幕会按系统设置自动息屏。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <Switch
@@ -72,7 +73,7 @@
                 android:layout_marginTop="20dp"
                 android:minHeight="48dp"
                 android:text="测试常亮"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="16sp" />
 
             <TextView
@@ -80,7 +81,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:textColor="#B3261E"
+                android:textColor="@color/error"
                 android:textSize="13sp"
                 android:visibility="gone" />
         </LinearLayout>
@@ -89,7 +90,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_card"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -97,7 +98,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="所需权限"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
@@ -106,7 +107,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="通知权限和“显示悬浮窗”权限缺一不可，否则不会开启常亮。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <TextView
@@ -115,13 +116,12 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="通知权限：未知"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="15sp" />
 
             <Button
                 android:id="@+id/requestNotificationButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="8dp"
                 android:text="授予通知权限" />
 
@@ -131,13 +131,12 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="显示悬浮窗权限：未知"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="15sp" />
 
             <Button
                 android:id="@+id/requestOverlayButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="8dp"
                 android:text="开启“显示悬浮窗”权限" />
         </LinearLayout>
@@ -146,7 +145,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_card"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -154,7 +153,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="HyperOS 保活设置"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
@@ -163,13 +162,12 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="为了防止系统在后台结束常亮服务，建议开启自启动，并把省电策略设为“无限制”。以下是尽力跳转入口；若系统不响应，请按文字路径手动设置。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <Button
                 android:id="@+id/autostartButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="12dp"
                 android:text="打开自启动设置（尽力跳转）" />
 
@@ -180,13 +178,12 @@
                 android:layout_marginTop="8dp"
                 android:lineSpacingExtra="2dp"
                 android:text="手动路径：设置 → 应用设置 → 应用管理 → 屏幕常亮 → 自启动 → 允许。若找不到，可在 手机管家 → 应用管理 → 权限 → 自启动 中开启。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <Button
                 android:id="@+id/batteryButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="12dp"
                 android:text="打开省电策略设置（尽力跳转）" />
 
@@ -197,13 +194,12 @@
                 android:layout_marginTop="8dp"
                 android:lineSpacingExtra="2dp"
                 android:text="手动路径：设置 → 应用设置 → 应用管理 → 屏幕常亮 → 省电策略 → 无限制（或 设置 → 电池 → 省电策略 → 无限制）。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <Button
                 android:id="@+id/appDetailsButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="12dp"
                 android:text="打开应用信息" />
         </LinearLayout>
@@ -212,7 +208,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
-            android:background="#FFFFFF"
+            android:background="@drawable/bg_card"
             android:orientation="vertical"
             android:padding="20dp">
 
@@ -220,7 +216,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="控制中心按钮"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="17sp"
                 android:textStyle="bold" />
 
@@ -229,13 +225,12 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:text="添加后可一键开启/关闭常亮，长按按钮可打开本页面。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <Button
                 android:id="@+id/addTileButton"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                style="@style/Widget.ScreenOn.Button"
                 android:layout_marginTop="12dp"
                 android:text="添加到控制中心（尽力调起系统面板）" />
 
@@ -245,7 +240,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:text="如果系统没有弹出添加面板，请按下方步骤手动添加。"
-                android:textColor="#5C665F"
+                android:textColor="@color/text_secondary"
                 android:textSize="13sp" />
 
             <TextView
@@ -254,7 +249,7 @@
                 android:layout_marginTop="16dp"
                 android:lineSpacingExtra="4dp"
                 android:text="在 HyperOS 控制中心手动添加：&#10;1. 从屏幕右上角下滑打开控制中心。&#10;2. 点击右上角“编辑”按钮（铅笔图标）进入编辑模式。&#10;3. 在下方未添加的快捷开关列表中找到“屏幕常亮”。&#10;4. 长按“屏幕常亮”并拖到上方已添加区域，或点击它完成添加。&#10;5. 点击“完成”保存；之后即可在控制中心点击使用，长按打开本页面。"
-                android:textColor="#1B1F1D"
+                android:textColor="@color/text_primary"
                 android:textSize="13sp" />
         </LinearLayout>
     </LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色主题 -->
+    <color name="page_background">#0F1110</color>
+    <color name="card_background">#1C201E</color>
+    <color name="text_primary">#E6EBE8</color>
+    <color name="text_secondary">#A3ADA7</color>
+    <color name="accent">#7AD6B0</color>
+    <color name="on_accent">#0F1110</color>
+    <color name="error">#FFB4AB</color>
+    <color name="ripple">#330F1110</color>
+    <color name="button_disabled_background">#2B312E</color>
+    <color name="button_disabled_text">#6C7772</color>
+</resources>
