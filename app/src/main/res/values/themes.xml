@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScreenOn" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#1F7A5C</item>
+        <item name="android:windowBackground">#F5F7F5</item>
+        <item name="android:statusBarColor">#F5F7F5</item>
+        <item name="android:navigationBarColor">#F5F7F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:textColorPrimary">#1B1F1D</item>
+        <item name="android:textColorSecondary">#5C665F</item>
+    </style>
+</resources>
